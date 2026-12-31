@@ -1,0 +1,22 @@
+[project]
+name = "applied-ai-engineering"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "the-accidental-engineer", email = "89292014+the-accidental-engineer@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.12.0",
+    "groq>=1.7.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+applied-ai-engineering = "applied_ai_engineering:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"

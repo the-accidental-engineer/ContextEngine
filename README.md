@@ -21,40 +21,42 @@ A modular, production-oriented Applied AI & Agentic Engineering workbench built 
 
 ## 📁 Project Structure
 
-```text
-ContextEngine/
-├── 01-llm-foundations/
-│   ├── 01_first_llm_call.py       # Basic GenAI client setup, system roles & token metrics
-│   ├── 02_streaming.py            # Real-time chunk streaming for low-latency responses
-│   └── 03_structured_output.py    # Pydantic JSON schema enforcement & model fallback routing
-├── 02-tool-calling/               # Function calling & autonomous agent loops (Upcoming)
-├── 03-rag-systems/                # Embeddings, chunking & Qdrant vector search (Upcoming)
-├── .env                           # Local API keys (ignored by Git)
-├── .gitignore                     # Git ignore rules
-├── pyproject.toml                 # Project metadata & dependencies
-└── uv.lock                        # Deterministic dependency lockfile
+    ContextEngine/
+    ├── 01-llm-foundations/
+    │   ├── 01_first_llm_call.py       # Basic GenAI client setup, system roles & token metrics
+    │   ├── 02_streaming.py            # Real-time chunk streaming for low-latency responses
+    │   └── 03_structured_output.py    # Pydantic JSON schema enforcement & model fallback routing
+    ├── 02-tool-calling/               # Function calling & autonomous agent loops (Upcoming)
+    ├── 03-rag-systems/                # Embeddings, chunking & Qdrant vector search (Upcoming)
+    ├── .env                           # Local API keys (ignored by Git)
+    ├── .gitignore                     # Git ignore rules
+    ├── pyproject.toml                 # Project metadata & dependencies
+    └── uv.lock                        # Deterministic dependency lockfile
 
+## 🚀 Getting Started
 
-🚀 Getting Started
+1. **Prerequisites:**
+   * Python 3.12 or higher installed on your machine
+   * `uv` package manager (`brew install uv` or `pip install uv`)
+   * A free API key from [Google AI Studio](https://google.com)
 
-1. Prerequisites:
-	• Python 3.12 or higher installed on your machine
-	• uv package manager (brew install uv or pip install uv)
-	• A free API key from Google AI Studio
-	
-2. Clone the repository:bash
-git clone git@github.com:the-accidental-engineer/ContextEngine.git
+2. **Clone the repository:**
 
-3. Navigate to the project directory:bash
-cd ContextEngine
+       git clone https://github.com
 
-4. Install dependencies:bash
-uv sync
+3. **Navigate to the project directory:**
 
-5. Configure Environment Variables:
-	• Create a .env file in the root directory and add your Gemini API key:
-	env
-    GEMINI_API_KEY=your_google_ai_studio_api_key
+       cd ContextEngine
 
-6. Run an example module:bash
-uv run 01-llm-foundations/03_structured_output.py
+4. **Install dependencies:**
+
+       uv sync
+
+5. **Configure Environment Variables:**
+   * Create a `.env` file in the root directory and add your Gemini API key:
+
+         GEMINI_API_KEY=your_google_ai_studio_api_key
+
+6. **Run an example module:**
+
+       uv run 01-llm-foundations/03_structured_output.py
